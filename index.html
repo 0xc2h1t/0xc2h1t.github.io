@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>v01d | reverse engineering and binary exploitation</title>
+<meta name="description" content="Reverse engineering notes, exploit write-ups and malware analysis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">root@v01d:~#</a>
+  <nav>
+    <a href="writeups.html">./writeups</a>
+    <a href="skills.html">./skills</a>
+    <a href="projects.html">./projects</a>
+    <a href="contact.html">./contact</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+<section class="hero" id="top">
+  <div class="win">
+    <div class="bar"><i></i><i></i><i></i><span>pwndbg: ./v01d</span></div>
+    <div class="term boot">
+      <p style="--i:0"><span class="pr">$</span> gdb -q ./v01d</p>
+      <p style="--i:1">pwndbg&gt; run $(python3 -c 'print("A"*72 + "B"*8)')</p>
+      <p class="err" style="--i:2">Program received signal SIGSEGV, Segmentation fault.</p>
+      <p class="reg" style="--i:3"> RIP  0x4242424242424242 ('BBBBBBBB')</p>
+      <p class="reg" style="--i:4"> RSP  0x7fffffffe3a8 ("AAAAAAAA")</p>
+      <p style="--i:5">control of RIP acquired.<span class="cur"></span></p>
+    </div>
+  </div>
+  <div class="boot">
+    <h1 style="--i:6" data-t="v01d">v01d</h1>
+    <p class="lead" style="--i:7">Reverse engineering, binary exploitation and malware analysis.<br>I read the code the vendor never meant you to see.</p>
+    <div style="--i:8"><a class="btn" href="writeups.html">./writeups</a><a class="btn" href="contact.html">./contact</a></div>
+  </div>
+</section>
+
+<section>
+  <p class="cmd"><b>cat about.txt</b></p>
+  <p>I'm v01d, a reverse engineer and exploit developer. I take compiled things apart: stripped ELF and PE binaries, packed loaders, firmware blobs, vendor drivers.</p>
+  <p>I write up what I find, from memory corruption bugs to the tradecraft of intrusion sets. Everything here comes from authorized research, CTFs and lab targets.</p>
+  <p>Currently digging into Windows kernel drivers and ARM firmware.</p>
+</section>
+
+<section>
+  <p class="cmd"><b>ls -l ./</b></p>
+  <ul class="posts pages">
+    <li><span class="meta perm">drwxr-xr-x</span><a href="writeups.html">writeups/</a><span class="tag">exploit and malware write-ups</span></li>
+    <li><span class="meta perm">drwxr-xr-x</span><a href="skills.html">skills/</a><span class="tag">tools, languages, focus areas</span></li>
+    <li><span class="meta perm">drwxr-xr-x</span><a href="projects.html">projects/</a><span class="tag">open-source tooling</span></li>
+    <li><span class="meta perm">drwxr-xr-x</span><a href="contact.html">contact/</a><span class="tag">mail, github, pgp</span></li>
+  </ul>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <p><a href="index.html">cd ~</a></p>
+  <p>[process exited with code 0]</p>
+  <p>2026 v01d. Static site, no trackers, no cookies.</p>
+</div></footer>
+
+</body>
+</html>
